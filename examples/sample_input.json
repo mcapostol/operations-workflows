@@ -1,0 +1,42 @@
+{
+  "invoices": [
+    {
+      "invoice_id": "INV-1001",
+      "reference": "ACME-2026-1001",
+      "counterparty": "Acme Demo SRL",
+      "outstanding": "1250.00"
+    },
+    {
+      "invoice_id": "INV-1002",
+      "reference": "NORTH-2026-77",
+      "counterparty": "Northwind Demo SA",
+      "outstanding": "840.50"
+    },
+    {
+      "invoice_id": "INV-1003",
+      "reference": "NORTH-2026-78",
+      "counterparty": "Northwind Demo SA",
+      "outstanding": "840.50"
+    }
+  ],
+  "transactions": [
+    {
+      "transaction_id": "TX-9001",
+      "reference": "ACME 2026/1001",
+      "counterparty": "Acme Demo SRL",
+      "amount": "1250.00"
+    },
+    {
+      "transaction_id": "TX-9002",
+      "reference": "TRANSFER NOVEMBER",
+      "counterparty": "Northwind Demo SA",
+      "amount": "840.50"
+    },
+    {
+      "transaction_id": "TX-9003",
+      "reference": "UNKNOWN",
+      "counterparty": "Example Services SRL",
+      "amount": "99.00"
+    }
+  ]
+}
